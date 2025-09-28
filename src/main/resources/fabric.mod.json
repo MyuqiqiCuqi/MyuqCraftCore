@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "myuqcraftcore",
+	"version": "${version}",
+	"name": "MyuqCraftCore",
+	"description": "WIP Mod that adds various shit to minecraft.",
+	"authors": [
+		"Myuqi"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/myuqcraftcore/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.myuqi.myuqcraftcore.MyuqCraftCore"
+		],
+		"fabric-datagen": [
+			"net.myuqi.myuqcraftcore.MyuqCraftCoreDataGenerator"
+		],
+		"client": [
+			"net.myuqi.myuqcraftcore.MyuqCraftClient"
+		]
+	},
+	"mixins": [
+		"myuqcraftcore.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
